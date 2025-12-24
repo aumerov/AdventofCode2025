@@ -1,3 +1,6 @@
+# P1: 
+# P2: 
+
 
 def puzzle1():
     ''' Note:
