@@ -1,5 +1,5 @@
 # P1: 44487518055
-# P2: 
+# P2: 53481866137
 
 
 def puzzle1():
@@ -59,7 +59,7 @@ def puzzle2():
                             ans += int(s)
                             break
 
-    return ans  # 69200784806 too high
+    return ans
 
 
 
