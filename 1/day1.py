@@ -35,12 +35,10 @@ def puzzle2():
     '''
     dial = 50   # current value dial is pointing to
     count = 0   # answer
-
     with open('input.txt', 'r') as file:
         for line in file:
             s = line.strip()
             turn = int(s[1:]) * (1 if s[0] == "R" else -1)
-
             # deal with multiple turns... inefficiently
             if abs(turn) > 100:
                 timesPast0 = abs(turn) // 100
